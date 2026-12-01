@@ -1,0 +1,697 @@
+{
+ "applinks": {
+  "details": [
+   {
+    "appIDs": [
+     "6GRVKGPT2V.rs.blokvolt.app"
+    ],
+    "components": [
+     {
+      "/": "/app/*",
+      "exclude": true
+     },
+     {
+      "/": "/assets/*",
+      "exclude": true
+     },
+     {
+      "/": "/world-data/*",
+      "exclude": true
+     },
+     {
+      "/": "/embed/map/*",
+      "exclude": true
+     },
+     {
+      "/": "/charging-stations/download/*",
+      "exclude": true
+     },
+     {
+      "/": "/charging-stations/about-data/*",
+      "exclude": true
+     },
+     {
+      "/": "/sr/embed/mapa/*",
+      "exclude": true
+     },
+     {
+      "/": "/sr/punjaci/preuzimanje/*",
+      "exclude": true
+     },
+     {
+      "/": "/sr/punjaci/o-podacima/*",
+      "exclude": true
+     },
+     {
+      "/": "/ru/embed/karta/*",
+      "exclude": true
+     },
+     {
+      "/": "/ru/zaryadki/skachat/*",
+      "exclude": true
+     },
+     {
+      "/": "/ru/zaryadki/o-dannyh/*",
+      "exclude": true
+     },
+     {
+      "/": "/de/embed/karte/*",
+      "exclude": true
+     },
+     {
+      "/": "/de/ladestationen/download/*",
+      "exclude": true
+     },
+     {
+      "/": "/de/ladestationen/ueber-die-daten/*",
+      "exclude": true
+     },
+     {
+      "/": "/fr/embed/carte/*",
+      "exclude": true
+     },
+     {
+      "/": "/fr/bornes-de-recharge/telechargement/*",
+      "exclude": true
+     },
+     {
+      "/": "/fr/bornes-de-recharge/a-propos-des-donnees/*",
+      "exclude": true
+     },
+     {
+      "/": "/nl/embed/kaart/*",
+      "exclude": true
+     },
+     {
+      "/": "/nl/laadstations/downloaden/*",
+      "exclude": true
+     },
+     {
+      "/": "/nl/laadstations/over-de-data/*",
+      "exclude": true
+     },
+     {
+      "/": "/es/embed/mapa/*",
+      "exclude": true
+     },
+     {
+      "/": "/es/puntos-de-carga/descargar/*",
+      "exclude": true
+     },
+     {
+      "/": "/es/puntos-de-carga/sobre-los-datos/*",
+      "exclude": true
+     },
+     {
+      "/": "/it/embed/mappa/*",
+      "exclude": true
+     },
+     {
+      "/": "/it/stazioni-di-ricarica/download/*",
+      "exclude": true
+     },
+     {
+      "/": "/it/stazioni-di-ricarica/informazioni-sui-dati/*",
+      "exclude": true
+     },
+     {
+      "/": "/pl/embed/mapa/*",
+      "exclude": true
+     },
+     {
+      "/": "/pl/stacje-ladowania/pobierz/*",
+      "exclude": true
+     },
+     {
+      "/": "/pl/stacje-ladowania/o-danych/*",
+      "exclude": true
+     },
+     {
+      "/": "/sv/embed/karta/*",
+      "exclude": true
+     },
+     {
+      "/": "/sv/laddstationer/ladda-ner/*",
+      "exclude": true
+     },
+     {
+      "/": "/sv/laddstationer/om-data/*",
+      "exclude": true
+     },
+     {
+      "/": "/nb/embed/kart/*",
+      "exclude": true
+     },
+     {
+      "/": "/nb/ladestasjoner/nedlasting/*",
+      "exclude": true
+     },
+     {
+      "/": "/nb/ladestasjoner/om-dataene/*",
+      "exclude": true
+     },
+     {
+      "/": "/da/embed/kort/*",
+      "exclude": true
+     },
+     {
+      "/": "/da/ladestationer/download/*",
+      "exclude": true
+     },
+     {
+      "/": "/da/ladestationer/om-dataene/*",
+      "exclude": true
+     },
+     {
+      "/": "/fi/embed/kartta/*",
+      "exclude": true
+     },
+     {
+      "/": "/fi/latausasemat/lataa-data/*",
+      "exclude": true
+     },
+     {
+      "/": "/fi/latausasemat/tietoa-datasta/*",
+      "exclude": true
+     },
+     {
+      "/": "/pt/embed/mapa/*",
+      "exclude": true
+     },
+     {
+      "/": "/pt/postos-de-carregamento/descarregar/*",
+      "exclude": true
+     },
+     {
+      "/": "/pt/postos-de-carregamento/sobre-os-dados/*",
+      "exclude": true
+     },
+     {
+      "/": "/charging-networks"
+     },
+     {
+      "/": "/charging-networks/*"
+     },
+     {
+      "/": "/charging-prices"
+     },
+     {
+      "/": "/charging-prices/*"
+     },
+     {
+      "/": "/charging-stations"
+     },
+     {
+      "/": "/charging-stations/*"
+     },
+     {
+      "/": "/da/betaling"
+     },
+     {
+      "/": "/da/betaling/*"
+     },
+     {
+      "/": "/da/kort"
+     },
+     {
+      "/": "/da/kort/*"
+     },
+     {
+      "/": "/da/ladenetvaerk"
+     },
+     {
+      "/": "/da/ladenetvaerk/*"
+     },
+     {
+      "/": "/da/ladepriser"
+     },
+     {
+      "/": "/da/ladepriser/*"
+     },
+     {
+      "/": "/da/ladestationer"
+     },
+     {
+      "/": "/da/ladestationer/*"
+     },
+     {
+      "/": "/da/ruter"
+     },
+     {
+      "/": "/da/ruter/*"
+     },
+     {
+      "/": "/de/bezahlen"
+     },
+     {
+      "/": "/de/bezahlen/*"
+     },
+     {
+      "/": "/de/karte"
+     },
+     {
+      "/": "/de/karte/*"
+     },
+     {
+      "/": "/de/ladenetze"
+     },
+     {
+      "/": "/de/ladenetze/*"
+     },
+     {
+      "/": "/de/ladepreise"
+     },
+     {
+      "/": "/de/ladepreise/*"
+     },
+     {
+      "/": "/de/ladestationen"
+     },
+     {
+      "/": "/de/ladestationen/*"
+     },
+     {
+      "/": "/de/routen"
+     },
+     {
+      "/": "/de/routen/*"
+     },
+     {
+      "/": "/es/como-pagar"
+     },
+     {
+      "/": "/es/como-pagar/*"
+     },
+     {
+      "/": "/es/mapa"
+     },
+     {
+      "/": "/es/mapa/*"
+     },
+     {
+      "/": "/es/precios-de-carga"
+     },
+     {
+      "/": "/es/precios-de-carga/*"
+     },
+     {
+      "/": "/es/puntos-de-carga"
+     },
+     {
+      "/": "/es/puntos-de-carga/*"
+     },
+     {
+      "/": "/es/redes-de-carga"
+     },
+     {
+      "/": "/es/redes-de-carga/*"
+     },
+     {
+      "/": "/es/rutas"
+     },
+     {
+      "/": "/es/rutas/*"
+     },
+     {
+      "/": "/fi/kartta"
+     },
+     {
+      "/": "/fi/kartta/*"
+     },
+     {
+      "/": "/fi/latausasemat"
+     },
+     {
+      "/": "/fi/latausasemat/*"
+     },
+     {
+      "/": "/fi/lataushinnat"
+     },
+     {
+      "/": "/fi/lataushinnat/*"
+     },
+     {
+      "/": "/fi/latausverkot"
+     },
+     {
+      "/": "/fi/latausverkot/*"
+     },
+     {
+      "/": "/fi/maksaminen"
+     },
+     {
+      "/": "/fi/maksaminen/*"
+     },
+     {
+      "/": "/fi/reitit"
+     },
+     {
+      "/": "/fi/reitit/*"
+     },
+     {
+      "/": "/fr/bornes-de-recharge"
+     },
+     {
+      "/": "/fr/bornes-de-recharge/*"
+     },
+     {
+      "/": "/fr/carte"
+     },
+     {
+      "/": "/fr/carte/*"
+     },
+     {
+      "/": "/fr/comment-payer"
+     },
+     {
+      "/": "/fr/comment-payer/*"
+     },
+     {
+      "/": "/fr/itineraires"
+     },
+     {
+      "/": "/fr/itineraires/*"
+     },
+     {
+      "/": "/fr/prix-de-la-recharge"
+     },
+     {
+      "/": "/fr/prix-de-la-recharge/*"
+     },
+     {
+      "/": "/fr/reseaux-de-recharge"
+     },
+     {
+      "/": "/fr/reseaux-de-recharge/*"
+     },
+     {
+      "/": "/how-to-pay"
+     },
+     {
+      "/": "/how-to-pay/*"
+     },
+     {
+      "/": "/it/come-pagare"
+     },
+     {
+      "/": "/it/come-pagare/*"
+     },
+     {
+      "/": "/it/mappa"
+     },
+     {
+      "/": "/it/mappa/*"
+     },
+     {
+      "/": "/it/percorsi"
+     },
+     {
+      "/": "/it/percorsi/*"
+     },
+     {
+      "/": "/it/prezzi-di-ricarica"
+     },
+     {
+      "/": "/it/prezzi-di-ricarica/*"
+     },
+     {
+      "/": "/it/reti-di-ricarica"
+     },
+     {
+      "/": "/it/reti-di-ricarica/*"
+     },
+     {
+      "/": "/it/stazioni-di-ricarica"
+     },
+     {
+      "/": "/it/stazioni-di-ricarica/*"
+     },
+     {
+      "/": "/map"
+     },
+     {
+      "/": "/map/*"
+     },
+     {
+      "/": "/nb/betaling"
+     },
+     {
+      "/": "/nb/betaling/*"
+     },
+     {
+      "/": "/nb/kart"
+     },
+     {
+      "/": "/nb/kart/*"
+     },
+     {
+      "/": "/nb/ladenettverk"
+     },
+     {
+      "/": "/nb/ladenettverk/*"
+     },
+     {
+      "/": "/nb/ladepriser"
+     },
+     {
+      "/": "/nb/ladepriser/*"
+     },
+     {
+      "/": "/nb/ladestasjoner"
+     },
+     {
+      "/": "/nb/ladestasjoner/*"
+     },
+     {
+      "/": "/nb/ruter"
+     },
+     {
+      "/": "/nb/ruter/*"
+     },
+     {
+      "/": "/nl/betalen"
+     },
+     {
+      "/": "/nl/betalen/*"
+     },
+     {
+      "/": "/nl/kaart"
+     },
+     {
+      "/": "/nl/kaart/*"
+     },
+     {
+      "/": "/nl/laadnetwerken"
+     },
+     {
+      "/": "/nl/laadnetwerken/*"
+     },
+     {
+      "/": "/nl/laadprijzen"
+     },
+     {
+      "/": "/nl/laadprijzen/*"
+     },
+     {
+      "/": "/nl/laadstations"
+     },
+     {
+      "/": "/nl/laadstations/*"
+     },
+     {
+      "/": "/nl/routes"
+     },
+     {
+      "/": "/nl/routes/*"
+     },
+     {
+      "/": "/pl/ceny-ladowania"
+     },
+     {
+      "/": "/pl/ceny-ladowania/*"
+     },
+     {
+      "/": "/pl/jak-placic"
+     },
+     {
+      "/": "/pl/jak-placic/*"
+     },
+     {
+      "/": "/pl/mapa"
+     },
+     {
+      "/": "/pl/mapa/*"
+     },
+     {
+      "/": "/pl/sieci-ladowania"
+     },
+     {
+      "/": "/pl/sieci-ladowania/*"
+     },
+     {
+      "/": "/pl/stacje-ladowania"
+     },
+     {
+      "/": "/pl/stacje-ladowania/*"
+     },
+     {
+      "/": "/pl/trasy"
+     },
+     {
+      "/": "/pl/trasy/*"
+     },
+     {
+      "/": "/pt/como-pagar"
+     },
+     {
+      "/": "/pt/como-pagar/*"
+     },
+     {
+      "/": "/pt/itinerarios"
+     },
+     {
+      "/": "/pt/itinerarios/*"
+     },
+     {
+      "/": "/pt/mapa"
+     },
+     {
+      "/": "/pt/mapa/*"
+     },
+     {
+      "/": "/pt/postos-de-carregamento"
+     },
+     {
+      "/": "/pt/postos-de-carregamento/*"
+     },
+     {
+      "/": "/pt/precos-de-carregamento"
+     },
+     {
+      "/": "/pt/precos-de-carregamento/*"
+     },
+     {
+      "/": "/pt/redes-de-carregamento"
+     },
+     {
+      "/": "/pt/redes-de-carregamento/*"
+     },
+     {
+      "/": "/routes"
+     },
+     {
+      "/": "/routes/*"
+     },
+     {
+      "/": "/ru/kak-platit"
+     },
+     {
+      "/": "/ru/kak-platit/*"
+     },
+     {
+      "/": "/ru/karta"
+     },
+     {
+      "/": "/ru/karta/*"
+     },
+     {
+      "/": "/ru/marshruty"
+     },
+     {
+      "/": "/ru/marshruty/*"
+     },
+     {
+      "/": "/ru/seti-zaryadok"
+     },
+     {
+      "/": "/ru/seti-zaryadok/*"
+     },
+     {
+      "/": "/ru/tseny-zaryadki"
+     },
+     {
+      "/": "/ru/tseny-zaryadki/*"
+     },
+     {
+      "/": "/ru/zaryadki"
+     },
+     {
+      "/": "/ru/zaryadki/*"
+     },
+     {
+      "/": "/sr/cene-punjenja"
+     },
+     {
+      "/": "/sr/cene-punjenja/*"
+     },
+     {
+      "/": "/sr/kako-platiti"
+     },
+     {
+      "/": "/sr/kako-platiti/*"
+     },
+     {
+      "/": "/sr/mapa"
+     },
+     {
+      "/": "/sr/mapa/*"
+     },
+     {
+      "/": "/sr/mreze-punjaca"
+     },
+     {
+      "/": "/sr/mreze-punjaca/*"
+     },
+     {
+      "/": "/sr/punjaci"
+     },
+     {
+      "/": "/sr/punjaci/*"
+     },
+     {
+      "/": "/sr/rute"
+     },
+     {
+      "/": "/sr/rute/*"
+     },
+     {
+      "/": "/sv/karta"
+     },
+     {
+      "/": "/sv/karta/*"
+     },
+     {
+      "/": "/sv/laddnatverk"
+     },
+     {
+      "/": "/sv/laddnatverk/*"
+     },
+     {
+      "/": "/sv/laddpriser"
+     },
+     {
+      "/": "/sv/laddpriser/*"
+     },
+     {
+      "/": "/sv/laddstationer"
+     },
+     {
+      "/": "/sv/laddstationer/*"
+     },
+     {
+      "/": "/sv/rutter"
+     },
+     {
+      "/": "/sv/rutter/*"
+     },
+     {
+      "/": "/sv/sa-betalar-du"
+     },
+     {
+      "/": "/sv/sa-betalar-du/*"
+     }
+    ]
+   }
+  ]
+ }
+}
