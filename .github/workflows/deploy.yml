@@ -144,6 +144,9 @@ jobs:
         if: steps.state.outputs.go == 'true'
         with:
           path: ${{ runner.temp }}/artifact
+          # dotfiles go into the artifact too: /.well-known/ (apple-app-site-association, assetlinks.json — links into
+          # the BlokVolt apps); the action leaves .git and .github out regardless
+          include-hidden-files: true
       - name: Live sitemaps before the deploy (for IndexNow)
         if: steps.state.outputs.go == 'true'
         continue-on-error: true
