@@ -92,7 +92,7 @@
 <div class="field"><label for="c-fuel">Karburanti</label><select class="select" id="c-fuel"><option value="petrol">Benzinë</option><option value="diesel">Naftë</option></select></div>
 <div class="field"><label for="c-l100">Litra për 100 km</label><input class="input" type="number" id="c-l100" min="2" max="25" step="0.1" value="6.5" inputmode="decimal"></div>
 </div>
-<div class="field"><label for="c-lp">Çmimi i litrit, lekë</label><input class="input" type="number" id="c-lp" min="50" max="400" step="1" value="190" inputmode="decimal"><span class="hint">Çmimet maksimale nga 14.10.2026: Benzinë 190, Naftë 213 lekë.</span></div>
+<div class="field"><label for="c-lp">Çmimi i litrit, lekë</label><input class="input" type="number" id="c-lp" min="50" max="400" step="1" value="160" inputmode="decimal"><span class="hint">Çmimet maksimale nga 19.11.2026: Benzinë 160, Naftë 201 lekë.</span></div>
 </div>
 </div>
 <aside class="box res" aria-live="polite">
@@ -104,7 +104,7 @@
 </aside>
 </form>
 <noscript><p class="note">Kalkulatori kërkon JavaScript. Më poshtë ka një shembull të llogaritur me tarifat e ERE-së.</p></noscript>
-<script id="calc-data" type="application/json">{"tariffs": [{"id": "deri700", "name": "Familje, deri në 700 kWh në muaj", "base": 8.5, "allin": 10.2, "parts": "8,5 lekë + TVSH 20 %"}, {"id": "mbi700", "name": "Familje, mbi 700 kWh në muaj", "base": 9.5, "allin": 11.4, "parts": "9,5 lekë + TVSH 20 %, për gjithë konsumin e muajit"}, {"id": "kalim700", "name": "Makina kalon pragun e 700 kWh (shembull)", "allin": 14.7, "parts": "llogaritje: 550 kWh të shtëpisë + 200 kWh të makinës; rritja e faturës ndarë me 200 kWh"}], "fuel": {"petrol": 190, "diesel": 213, "date": "14.10.2026", "src": "https://www.balkanweb.com/bordi-i-transparences-vendos-cmimet-e-reja-te-naftes-dhe-benzines-ja-sa-do-te-shiten-nga-sot/", "src_label": "BalkanWeb, 14.10.2026"}, "d": {"km": 1200, "kwh100": 17, "loss": 10, "share": 20, "tariff": "deri700", "pub": 60, "pub_hint": "Rrjetet nuk publikojnë çmime; sipas OSHEE-së karikimi publik kushton 40–60 lekë për kWh (11.11.2025).", "l100_petrol": 6.5, "l100_diesel": 5.5, "chips": [["OSHEE, kufiri i poshtëm", 40], ["OSHEE, kufiri i sipërm", 60]], "kwh_max": 200, "kwh_step": 0.01, "pub_step": 1, "l_min": 50, "l_max": 400, "l_step": 1}, "cur": "lekë", "dec": ",", "thou": " ", "trim": true, "T": {"petrol": "Benzinë", "diesel": "Naftë", "pm": "lekë në muaj", "py": "lekë në vit"}}</script>
+<script id="calc-data" type="application/json">{"tariffs": [{"id": "deri700", "name": "Familje, deri në 700 kWh në muaj", "base": 8.5, "allin": 10.2, "parts": "8,5 lekë + TVSH 20 %"}, {"id": "mbi700", "name": "Familje, mbi 700 kWh në muaj", "base": 9.5, "allin": 11.4, "parts": "9,5 lekë + TVSH 20 %, për gjithë konsumin e muajit"}, {"id": "kalim700", "name": "Makina kalon pragun e 700 kWh (shembull)", "allin": 14.7, "parts": "llogaritje: 550 kWh të shtëpisë + 200 kWh të makinës; rritja e faturës ndarë me 200 kWh"}], "fuel": {"petrol": 160, "diesel": 201, "date": "19.11.2026", "src": "https://www.balkanweb.com/?p=3082298", "src_label": "BalkanWeb, 19.11.2026"}, "d": {"km": 1200, "kwh100": 17, "loss": 10, "share": 20, "tariff": "deri700", "pub": 60, "pub_hint": "Rrjetet nuk publikojnë çmime; sipas OSHEE-së karikimi publik kushton 40–60 lekë për kWh (11.11.2025).", "l100_petrol": 6.5, "l100_diesel": 5.5, "chips": [["OSHEE, kufiri i poshtëm", 40], ["OSHEE, kufiri i sipërm", 60]], "kwh_max": 200, "kwh_step": 0.01, "pub_step": 1, "l_min": 50, "l_max": 400, "l_step": 1}, "cur": "lekë", "dec": ",", "thou": " ", "trim": true, "T": {"petrol": "Benzinë", "diesel": "Naftë", "pm": "lekë në muaj", "py": "lekë në vit"}}</script>
 <script>
 (function(){
  var D=JSON.parse(document.getElementById('calc-data').textContent),T=D.T,C=D.cur,M=D.trim?0:2;
@@ -160,7 +160,7 @@
 <li><strong>Në shtëpi:</strong> çmimi i ERE-së × 1,2 (TVSH 20 %). Energjia nga priza = kilometrat × konsumi ÷ 100 × (1 + humbjet).</li>
 <li><strong>Pragu i 700 kWh:</strong> rritja e faturës ndahet me kilovat-orët e makinës. Për shembullin: (750 × 9,5 − 550 × 8,5) × 1,2 ÷ 200 = 14,7 lekë për kWh. Vlera ndryshon sipas konsumit të familjes dhe të makinës.</li>
 <li><strong>Karikuesit publikë:</strong> kWh që merr makina × çmimi për kWh. Rrjetet nuk publikojnë çmime; si vlerë fillestare është vendosur kufiri i sipërm i vlerësimit të OSHEE-së, 60 lekë për kWh.</li>
-<li><strong>Karburanti:</strong> kilometrat × litrat për 100 km ÷ 100 × çmimi i litrit. Janë vendosur çmimet maksimale të Bordit të Transparencës nga 14.10.2026: benzinë 190 lekë, naftë 213 lekë për litër (<a href="https://www.balkanweb.com/bordi-i-transparences-vendos-cmimet-e-reja-te-naftes-dhe-benzines-ja-sa-do-te-shiten-nga-sot/">BalkanWeb, 14.10.2026</a>). Raportimet nuk thonë nëse çmimet përfshijnë TVSH.</li>
+<li><strong>Karburanti:</strong> kilometrat × litrat për 100 km ÷ 100 × çmimi i litrit. Janë vendosur çmimet maksimale të Bordit të Transparencës nga 19.11.2026: benzinë 160 lekë, naftë 201 lekë për litër (<a href="https://www.balkanweb.com/?p=3082298">BalkanWeb, 19.11.2026</a>). Raportimet nuk thonë nëse çmimet përfshijnë TVSH.</li>
 </ul>
 </details>
 <h2>Karikuesi në pallat</h2>
