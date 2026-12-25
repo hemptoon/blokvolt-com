@@ -6,7 +6,7 @@
 <script>(function(){try{if(localStorage.getItem('bv_theme')==='light'){document.documentElement.setAttribute('data-theme','light');document.querySelector('meta[name=theme-color]').content='#FFFFFF'}}catch(e){}})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Koliko košta punjenje električnog auta kod kuće (EPCG)</title>
-<meta name="description" content="Kalkulator punjenja kod kuće s cijenama EPCG-a od 01.01.2026. za višu i nižu tarifu, s mrežnim naknadama i PDV-om, i poređenje s benzinom.">
+<meta name="description" content="Kalkulator punjenja kod kuće s cijenama EPCG-a od 01.01.2027. za višu i nižu tarifu, s mrežnim naknadama i PDV-om, i poređenje s benzinom.">
 <link rel="canonical" href="https://blokvolt.com/me/punjenje-kod-kuce/">
 <link rel="alternate" hreflang="hr-HR" href="https://blokvolt.com/hr/punjenje-kod-kuce/">
 <link rel="alternate" hreflang="bs-BA" href="https://blokvolt.com/ba/punjenje-kod-kuce/">
@@ -23,7 +23,7 @@
 <meta property="og:site_name" content="BlokVolt">
 <meta property="og:locale" content="sr_ME">
 <meta property="og:title" content="Koliko košta punjenje električnog auta kod kuće (EPCG)">
-<meta property="og:description" content="Kalkulator punjenja kod kuće s cijenama EPCG-a od 01.01.2026. za višu i nižu tarifu, s mrežnim naknadama i PDV-om, i poređenje s benzinom.">
+<meta property="og:description" content="Kalkulator punjenja kod kuće s cijenama EPCG-a od 01.01.2027. za višu i nižu tarifu, s mrežnim naknadama i PDV-om, i poređenje s benzinom.">
 <meta property="og:url" content="https://blokvolt.com/me/punjenje-kod-kuce/">
 <meta property="og:image" content="https://blokvolt.com/assets/og/og-me.png"><meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -38,7 +38,7 @@
 <script type="application/ld+json">{
  "@context": "https://schema.org",
  "@graph": [
-  {"@type": "WebPage", "headline": "Punjenje kod ku\u0107e ili na javnom punja\u010du", "name": "Koliko ko\u0161ta punjenje elektri\u010dnog auta kod ku\u0107e (EPCG)", "description": "Kalkulator punjenja kod ku\u0107e s cijenama EPCG-a od 01.01.2026. za vi\u0161u i ni\u017eu tarifu, s mre\u017enim naknadama i PDV-om, i pore\u0111enje s benzinom.", "inLanguage": "sr-Latn-ME", "url": "https://blokvolt.com/me/punjenje-kod-kuce/",
+  {"@type": "WebPage", "headline": "Punjenje kod ku\u0107e ili na javnom punja\u010du", "name": "Koliko ko\u0161ta punjenje elektri\u010dnog auta kod ku\u0107e (EPCG)", "description": "Kalkulator punjenja kod ku\u0107e s cijenama EPCG-a od 01.01.2027. za vi\u0161u i ni\u017eu tarifu, s mre\u017enim naknadama i PDV-om, i pore\u0111enje s benzinom.", "inLanguage": "sr-Latn-ME", "url": "https://blokvolt.com/me/punjenje-kod-kuce/",
    "dateModified": "2026-12-05", "author": {"@type": "Organization", "name": "BlokVolt", "url": "https://blokvolt.com/"}, "publisher": {"@type": "Organization", "name": "BlokVolt", "url": "https://blokvolt.com/"},
    "about": {"@type": "Country", "name": "Crna Gora"}, "isAccessibleForFree": true},
   {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "BlokVolt", "item": "https://blokvolt.com/"}, {"@type": "ListItem", "position": 2, "name": "Crna Gora", "item": "https://blokvolt.com/me/"}, {"@type": "ListItem", "position": 3, "name": "Punjenje kod ku\u0107e ili na javnom punja\u010du", "item": "https://blokvolt.com/me/punjenje-kod-kuce/"}]}
@@ -79,7 +79,7 @@
 </div></div>
 <div class="box"><h2>Struja kod kuće</h2><div class="fields2">
 <div class="field wide"><label for="c-tariff">Tarifa</label><select class="select" id="c-tariff"><option value="nt" selected>Dvotarifno, niža tarifa (noć)</option><option value="vt">Dvotarifno, viša tarifa (dan)</option><option value="jt">Jednotarifno brojilo</option><option value="custom">Upisaću cijenu sa računa</option></select></div>
-<div class="field" id="w-custom" hidden><label for="c-custom">Cijena kWh sa računa, €</label><input class="input" type="number" id="c-custom" min="0" max="5" step="0.001" value="0.07271616" inputmode="decimal"></div>
+<div class="field" id="w-custom" hidden><label for="c-custom">Cijena kWh sa računa, €</label><input class="input" type="number" id="c-custom" min="0" max="5" step="0.001" value="0.07286015" inputmode="decimal"></div>
 </div>
 <p class="note">Kilovat-sat sa naknadama i PDV-om: <b id="o-hp"></b></p>
 <details><summary>Gubici pri punjenju, %</summary><div class="field"><label for="c-loss">Gubici pri punjenju, %</label><input class="input" type="number" id="c-loss" min="0" max="30" step="1" value="10" inputmode="numeric"><span class="hint">Dio struje ostaje u punjaču i kablu.</span></div></details>
@@ -104,7 +104,7 @@
 </aside>
 </form>
 <noscript><p class="note">Kalkulatoru treba JavaScript. Iznad je primjer sa zadatim vrijednostima.</p></noscript>
-<script id="calc-data" type="application/json">{"tariffs": [{"id": "nt", "name": "Dvotarifno, niža tarifa (noć)", "allin": 0.07271616, "parts": "energija 2,6212 + mreža 2,9154 + OIE 0,4730 c€, + PDV 21 %"}, {"id": "vt", "name": "Dvotarifno, viša tarifa (dan)", "allin": 0.13970902, "parts": "energija 5,2424 + mreža 5,8308 + OIE 0,4730 c€, + PDV 21 %"}, {"id": "jt", "name": "Jednotarifno brojilo", "allin": 0.11522709, "parts": "energija 4,2686 + mreža 4,7813 + OIE 0,4730 c€, + PDV 21 %"}], "fuel": {"petrol": 1.6, "diesel": 1.89, "date": "24.11.2026.", "src": "https://nafta.hr/crna-gora-eurosuper-95-jeftiniji-3-centa-eurodizel-3-centa/", "src_label": "Nafta.hr — maksimalne cijene goriva od 24.11.2026."}, "d": {"km": 1200, "kwh100": 17, "loss": 10, "share": 0, "tariff": "nt", "pub": 0.4, "l100_petrol": 6.5, "l100_diesel": 5.5, "chips": [], "pub_hint": "Operateri u Crnoj Gori ne objavljuju cijene javnog punjenja: upišite cijenu koju ste platili."}, "cur": "€", "dec": ",", "thou": ".", "trim": false, "T": {"petrol": "Eurosuper 95", "diesel": "Eurodizel", "pm": "€ mjesečno", "py": "€ godišnje"}}</script>
+<script id="calc-data" type="application/json">{"tariffs": [{"id": "nt", "name": "Dvotarifno, niža tarifa (noć)", "allin": 0.07286015, "parts": "energija 3,0156 + mreža 2,5329 + OIE 0,4730 c€, + PDV 21 %"}, {"id": "vt", "name": "Dvotarifno, viša tarifa (dan)", "allin": 0.13999579, "parts": "energija 6,0312 + mreža 5,0657 + OIE 0,4730 c€, + PDV 21 %"}, {"id": "jt", "name": "Jednotarifno brojilo", "allin": 0.11555258, "parts": "energija 4,9100 + mreža 4,1668 + OIE 0,4730 c€, + PDV 21 %"}], "fuel": {"petrol": 1.6, "diesel": 1.89, "date": "24.11.2026.", "src": "https://nafta.hr/crna-gora-eurosuper-95-jeftiniji-3-centa-eurodizel-3-centa/", "src_label": "Nafta.hr — maksimalne cijene goriva od 24.11.2026."}, "d": {"km": 1200, "kwh100": 17, "loss": 10, "share": 0, "tariff": "nt", "pub": 0.4, "l100_petrol": 6.5, "l100_diesel": 5.5, "chips": [], "pub_hint": "Operateri u Crnoj Gori ne objavljuju cijene javnog punjenja: upišite cijenu koju ste platili."}, "cur": "€", "dec": ",", "thou": ".", "trim": false, "T": {"petrol": "Eurosuper 95", "diesel": "Eurodizel", "pm": "€ mjesečno", "py": "€ godišnje"}}</script>
 <script>
 (function(){
  var D=JSON.parse(document.getElementById('calc-data').textContent),T=D.T,C=D.cur,M=D.trim?0:2;
@@ -136,28 +136,29 @@
 </script>
 
 <h2>Kilovat-sat kod kuće</h2>
-<p>Cijene su iz cjenovnika EPCG-a za domaćinstva od 01.01.2026. (osnovni model): aktivna energija, angažovanje mrežnog kapaciteta, gubici u mreži i naknada za obnovljive izvore, uz PDV 21 %. Fiksna mjesečna naknada za priključnu snagu nije uračunata.</p>
+<p>Cijene su iz cjenovnika EPCG-a za domaćinstva od 01.01.2027. (osnovni model): aktivna energija, angažovanje mrežnog kapaciteta, gubici u mreži i naknada za obnovljive izvore, uz PDV 21 %. Naknada za obnovljive izvore plaća se samo na potrošnju preko 300 kWh mjesečno, a iznos za 2027. još nije objavljen, pa je računat iznos za 2026. Fiksna mjesečna naknada za priključnu snagu nije uračunata.</p>
 <div class="tw stack"><div class="tw"><table><thead><tr><th>Tarifa</th><th class="num">Ukupno po kWh</th><th class="num">100 km (17 kWh + 10 %)</th></tr></thead><tbody>
-<tr><td data-label="Tarifa"><b>Dvotarifno, niža tarifa (noć)</b><small>energija 2,6212 + mreža 2,9154 + OIE 0,4730 c€, + PDV 21 %</small></td><td class="num" data-label="Ukupno po kWh"><b>0,073 €</b></td><td class="num" data-label="100 km (17 kWh + 10 %)">1,36 €</td></tr>
-<tr><td data-label="Tarifa"><b>Dvotarifno, viša tarifa (dan)</b><small>energija 5,2424 + mreža 5,8308 + OIE 0,4730 c€, + PDV 21 %</small></td><td class="num" data-label="Ukupno po kWh"><b>0,140 €</b></td><td class="num" data-label="100 km (17 kWh + 10 %)">2,61 €</td></tr>
-<tr><td data-label="Tarifa"><b>Jednotarifno brojilo</b><small>energija 4,2686 + mreža 4,7813 + OIE 0,4730 c€, + PDV 21 %</small></td><td class="num" data-label="Ukupno po kWh"><b>0,115 €</b></td><td class="num" data-label="100 km (17 kWh + 10 %)">2,15 €</td></tr>
+<tr><td data-label="Tarifa"><b>Dvotarifno, niža tarifa (noć)</b><small>energija 3,0156 + mreža 2,5329 + OIE 0,4730 c€, + PDV 21 %</small></td><td class="num" data-label="Ukupno po kWh"><b>0,073 €</b></td><td class="num" data-label="100 km (17 kWh + 10 %)">1,36 €</td></tr>
+<tr><td data-label="Tarifa"><b>Dvotarifno, viša tarifa (dan)</b><small>energija 6,0312 + mreža 5,0657 + OIE 0,4730 c€, + PDV 21 %</small></td><td class="num" data-label="Ukupno po kWh"><b>0,140 €</b></td><td class="num" data-label="100 km (17 kWh + 10 %)">2,62 €</td></tr>
+<tr><td data-label="Tarifa"><b>Jednotarifno brojilo</b><small>energija 4,9100 + mreža 4,1668 + OIE 0,4730 c€, + PDV 21 %</small></td><td class="num" data-label="Ukupno po kWh"><b>0,116 €</b></td><td class="num" data-label="100 km (17 kWh + 10 %)">2,16 €</td></tr>
 </tbody></table></div></div>
 
 <p>Cijene po modelima EPCG-a (osnovni, plavi, zeleni, crveni) i sati niže tarife nalaze se na stranici <a href="/me/cijena-struje/">Cijena struje</a>.</p>
 <ul>
 <li><strong>Niža tarifa.</strong> Niža tarifa: od 23 do 7 h, a na novim multifunkcionalnim brojilima i nedjeljom cijeli dan; starija dvotarifna brojila s uklopnim satom po ljetnjem računanju vremena računaju je od 0 do 8 h (REGAGEN, metodologija iz jula 2026.). Noćno punjenje je upola jeftinije od dnevnog.</li>
-<li><strong>Fiksni dio</strong> mrežne naknade (0,84 € mjesečno s PDV-om za odobrenu snagu do 8 kW) plaćate i bez auta, pa ga kalkulator ne računa.</li>
-<li><strong>Popusti.</strong> EPCG redovnim platišama daje popuste na račun; uslove za 2026. nije bilo moguće provjeriti, pa nisu uračunati.</li>
+<li><strong>Naknada za obnovljive izvore</strong> plaća se samo na potrošnju preko 300 kWh mjesečno. Kalkulator je računa na svaki kWh za auto, jer punjenje potrošnju obično podigne iznad te granice.</li>
+<li><strong>Fiksni dio</strong> mrežne naknade (0,70 € mjesečno s PDV-om za odobrenu snagu do 8 kW) plaćate i bez auta, pa ga kalkulator ne računa.</li>
+<li><strong>Popusti.</strong> EPCG redovnim platišama daje popuste na račun; uslove nije bilo moguće provjeriti, pa nisu uračunati.</li>
 </ul>
 <details>
 <summary>Kako se računa</summary>
 <ul>
-<li><strong>Kod kuće:</strong> (aktivna energija + angažovanje mrežnog kapaciteta + gubici u mreži + naknada za obnovljive izvore) × 1,21 (PDV), po cjenovniku EPCG-a od 01.01.2026. Struja sa zida = kilometri × potrošnja ÷ 100 × (1 + gubici).</li>
+<li><strong>Kod kuće:</strong> (aktivna energija + angažovanje mrežnog kapaciteta + gubici u mreži + naknada za obnovljive izvore) × 1,21 (PDV), po cjenovniku EPCG-a od 01.01.2027. Struja sa zida = kilometri × potrošnja ÷ 100 × (1 + gubici).</li>
 <li><strong>Javni punjači:</strong> kWh koje auto primi × cijena po kWh; operateri cijene ne objavljuju, pa upišite svoju.</li>
 <li><strong>Gorivo:</strong> kilometri × litara na 100 km ÷ 100 × cijena litra. Zadate su maksimalne cijene od 24.11.2026.: Eurosuper 95 1,60 €, Eurodizel 1,89 € (<a href="https://nafta.hr/crna-gora-eurosuper-95-jeftiniji-3-centa-eurodizel-3-centa/">Nafta.hr</a>). Ministarstvo ih mijenja svake sedmice.</li>
 </ul>
 </details>
-<details class="src"><summary>Izvori (3)</summary><ul><li><a href="https://epcg.com/cijene" rel="noopener nofollow">EPCG — cijene za domaćinstva od 01.01.2026. (aktivna energija po modelima, mrežne usluge i naknade)</a> — provjereno 28.10.2026.</li><li><a href="https://regagen.co.me/wp-content/uploads/2025/11/2025.11.21_CEDIS_Privremene-cijene-2026.pdf" rel="noopener nofollow">REGAGEN — privremene cijene za korišćenje distributivnog sistema 2026. (CEDIS)</a> — 21.11.2025.</li><li><a href="https://regagen.co.me/wp-content/uploads/2026/07/2026.07.16_Metodologije-RDP_ODS_Final.pdf" rel="noopener nofollow">REGAGEN — metodologija za distributivni sistem (Sl. list CG 97/26), čl. 27: sati niže tarife</a> — 06.07.2026.</li></ul></details>
+<details class="src"><summary>Izvori (4)</summary><ul><li><a href="https://epcg.com/cijene" rel="noopener nofollow">EPCG — cijene za domaćinstva od 01.01.2027. (objavljeno 15.12.2026.) (aktivna energija po modelima, mrežne usluge i naknade)</a> — provjereno 25.12.2026.</li><li><a href="https://regagen.co.me/wp-content/uploads/2026/12/2026.11.30_CEDIS_RDP_-Odluka.pdf" rel="noopener nofollow">REGAGEN — cijene za korišćenje distributivnog sistema 2027–2029. (CEDIS, odluka 26/2902-22): angažovani kapacitet, gubici, fiksna naknada</a> — 30.11.2026.</li><li><a href="https://regagen.co.me/wp-content/uploads/2026/07/2026.07.16_Metodologije-RDP_ODS_Final.pdf" rel="noopener nofollow">REGAGEN — metodologija za distributivni sistem (Sl. list CG 97/26), čl. 27: sati niže tarife</a> — 06.07.2026.</li><li><a href="https://www.ekapija.com/news/3252599/vlada-crne-gore-preispitace-subvencije-za-proizvodnju-struje-iz-obnovljivih-izvora-energije" rel="noopener nofollow">Uredba o naknadi za podsticanje obnovljivih izvora: domaćinstva ne plaćaju naknadu na prvih 300 kWh mjesečno (eKapija); isto pokazuje EPCG-ov primjer računa za 500 kWh</a> — april 2021.</li></ul></details>
 </div>
 <div class="sec"><div class="sec-head"><h2>Povezano</h2></div><div class="tiles"><a class="tile" href="/me/cijena-struje/"><span class="ic"><svg class="i " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2.5 5 13.5h6l-1 8 8-11h-6l1-8Z"/></svg></span><h3>Cijena struje</h3><p>Kilovat-sat kod EPCG-a noću i danju, po modelima, sati niže tarife i punjenje auta.</p></a><a class="tile" href="/me/cijene/"><span class="ic"><svg class="i " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="9" cy="7" rx="5.5" ry="2.5"/><path d="M3.5 7v4c0 1.4 2.5 2.5 5.5 2.5s5.5-1.1 5.5-2.5V7"/><path d="M9.5 16.3c.9 1 3 1.7 5.5 1.7 3 0 5.5-1.1 5.5-2.5V11c0-1.2-1.8-2.2-4.3-2.4"/><path d="M3.5 11v4c0 1.4 2.5 2.5 5.5 2.5"/></svg></span><h3>Cijene</h3><p>Šta objavljuju EKO, Tesla i opštine, i šta provjeriti prije punjenja.</p></a><a class="tile" href="/me/subvencije/"><span class="ic"><svg class="i " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="8" width="17" height="4" rx="1"/><path d="M5 12v8.5h14V12M12 8v12.5M12 8S10.5 3.5 8 3.5 5.5 6.5 8 8M12 8s1.5-4.5 4-4.5 2.5 3 0 4.5"/></svg></span><h3>Subvencije</h3><p>Eko-fond: do 7.200 € po vozilu u 2025., SKLAD e-mobility; otvorenog konkursa trenutno nema.</p></a></div></div><p class="upd">Ažurirano 05.12.2026. · <a href="mailto:hello@blokvolt.com?subject=Ispravka%20%28blokvolt.com/me%29">Prijavite grešku</a></p>
 </div></main>
